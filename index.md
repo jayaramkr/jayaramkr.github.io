@@ -17,11 +17,10 @@ pulls the next paragraph into the heading.
 # Jayaram K Radhakrishnan
 
 <p class="intro">
-I am a <strong>Director of AI/ML Engineering at BNY</strong>, in the AI4Builders organization
-within the AI Hub. Before that I spent twelve years at
-<a href="https://research.ibm.com/people/jayaram-kr-kallapalayam-radhakrishnan">IBM Research</a>
-working on agents and automation, most recently on <strong>agentic memory</strong> — how
-autonomous agents form, store, retrieve, and reuse what they learn from experience.
+I am <strong>Director, AI/ML Engineering at BNY</strong>, in the AI4Builders organization
+within the AI Hub. Before that I spent twelve years at IBM Research working on agents and
+automation, most recently on <strong>agentic memory</strong> — how autonomous agents form,
+store, retrieve, and reuse what they learn from experience.
 </p>
 
 <p class="namenote">
@@ -83,6 +82,4 @@ learning, and deep learning infrastructure.
 Find me on [LinkedIn](https://www.linkedin.com/in/jayaramkr/) — that is the best way to reach me.
 Publication records:
 [Google Scholar](https://scholar.google.com/citations?user=okMlqaMAAAAJ&hl=en) ·
-[DBLP](https://dblp.org/pid/21/2983.html). My
-[IBM Research page](https://research.ibm.com/people/jayaram-kr-kallapalayam-radhakrishnan)
-covers the work through 2026.
+[DBLP](https://dblp.org/pid/21/2983.html). This site is the fullest record of the work.

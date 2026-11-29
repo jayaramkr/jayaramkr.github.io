@@ -6,7 +6,7 @@ publishing_name: K. R. Jayaram
 legal_name: Jayaram Kallapalayam Radhakrishnan
 tagline: Director, AI/ML Engineering, BNY
 description: >-
-  Jayaram K Radhakrishnan is Director of AI/ML Engineering at BNY, in the
+  Jayaram K Radhakrishnan is Director, AI/ML Engineering at BNY, in the
   AI4Builders organization within the AI Hub. Previously twelve years at IBM
   Research, working on agents, agentic memory, and federated learning. He
   publishes as K. R. Jayaram.
@@ -17,10 +17,10 @@ lang: en
 # Flip to false to remove the banner once the site is ready.
 under_construction: true
 
-# Footer / header links. Add or remove freely.
+# Footer / header links. Add or remove freely. The IBM Research page is not
+# here: it is being retired, so it is linked once, from the IBM position on the
+# CV, rather than from the footer of every page.
 links:
-  - name: IBM Research
-    url: https://research.ibm.com/people/jayaram-kr-kallapalayam-radhakrishnan
   - name: Google Scholar
     url: https://scholar.google.com/citations?user=okMlqaMAAAAJ&hl=en
   - name: DBLP

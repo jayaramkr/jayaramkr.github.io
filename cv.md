@@ -17,7 +17,7 @@ description: CV of Jayaram K Radhakrishnan — positions at IBM Research and HP 
     the AI Hub.</span>
   </li>
   <li>
-    <span class="cv-what">IBM Research</span>
+    <span class="cv-what"><a href="https://research.ibm.com/people/jayaram-kr-kallapalayam-radhakrishnan">IBM Research</a></span>
     <span class="cv-where">Yorktown Heights, NY<span class="sep">·</span>2014 – 2026</span>
     <span class="cv-note">Research Scientist → Staff Research Scientist → Senior Research Scientist.
     Agents and agentic memory, conversational and visual copilots for business automation,
