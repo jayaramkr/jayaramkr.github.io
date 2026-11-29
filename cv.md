@@ -11,8 +11,14 @@ description: CV of Jayaram K Radhakrishnan — positions at IBM Research and HP 
 
 <ul class="cv-list">
   <li>
-    <span class="cv-what">IBM Research</span>
-    <span class="cv-where">Yorktown Heights, NY<span class="sep">·</span>2014 – present</span>
+    <span class="cv-what">BNY</span>
+    <span class="cv-where">New York, NY<span class="sep">·</span>2026 – present</span>
+    <span class="cv-note">Director, AI/ML Engineering, in the AI4Builders organization within
+    the AI Hub.</span>
+  </li>
+  <li>
+    <span class="cv-what"><a href="https://research.ibm.com/people/jayaram-kr-kallapalayam-radhakrishnan">IBM Research</a></span>
+    <span class="cv-where">Yorktown Heights, NY<span class="sep">·</span>2014 – 2026</span>
     <span class="cv-note">Research Scientist → Staff Research Scientist → Senior Research Scientist.
     Agents and agentic memory, conversational and visual copilots for business automation,
     federated learning, and platforms for large-scale distributed training.</span>
@@ -48,7 +54,7 @@ Alcatel-Lucent (2004–2005).
   </li>
 </ul>
 
-## What I work on
+## Recent work
 
 Agentic memory — extracting reusable knowledge from agent execution traces, and retrieving it
 under a cost budget. LLM agents for enterprise automation, grounded in real API catalogs.

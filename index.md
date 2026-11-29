@@ -1,6 +1,6 @@
 ---
 layout: default
-description: Jayaram K Radhakrishnan — senior technical leader at IBM working on agents and automation, with a focus on agentic memory.
+description: Jayaram K Radhakrishnan — Director, AI/ML Engineering at BNY. Previously IBM Research, working on agents, agentic memory, and federated learning.
 ---
 {%- comment -%}
 Counts used further down. Kept at the top of the file: a Liquid tag that trims
@@ -17,9 +17,10 @@ pulls the next paragraph into the heading.
 # Jayaram K Radhakrishnan
 
 <p class="intro">
-I am a senior technical leader at <a href="https://research.ibm.com/people/jayaram-kr-kallapalayam-radhakrishnan">IBM Research</a>,
-working on <strong>agents and automation</strong>. My current focus is <strong>agentic memory</strong> —
-how autonomous agents form, store, retrieve, and reuse what they learn from experience.
+I am <strong>Director, AI/ML Engineering at BNY</strong>, in the AI4Builders organization
+within the AI Hub. Before that I spent twelve years at IBM Research working on agents and
+automation, most recently on <strong>agentic memory</strong> — how autonomous agents form,
+store, retrieve, and reuse what they learn from experience.
 </p>
 
 <p class="namenote">
@@ -30,13 +31,13 @@ Jayaram Kallapalayam Radhakrishnan.
 Agents that run real work do not fail because a single model call is weak. They fail because
 nothing carries forward: the same subtask gets re-derived, hard-won context is dropped between
 runs, and useful trajectories are thrown away instead of becoming reusable knowledge. Memory is
-the systems problem underneath that, and it is the one I spend my time on.
+the systems problem underneath that, and it is the one I have spent my time on.
 
 ## News
 
 {% include news_list.html items=news limit=4 %}
 
-## What I work on
+## Recent work
 
 **Agentic memory.** Turning agent trajectories into durable, retrievable knowledge — generating
 memory from execution traces, generalizing subtask-level knowledge so it transfers beyond the run
@@ -78,8 +79,7 @@ learning, and deep learning infrastructure.
 
 ## Elsewhere
 
-My [IBM Research page](https://research.ibm.com/people/jayaram-kr-kallapalayam-radhakrishnan)
-is the official one. Find me on [LinkedIn](https://www.linkedin.com/in/jayaramkr/) — that is the
-best way to reach me. Publication records:
+Find me on [LinkedIn](https://www.linkedin.com/in/jayaramkr/) — that is the best way to reach me.
+Publication records:
 [Google Scholar](https://scholar.google.com/citations?user=okMlqaMAAAAJ&hl=en) ·
-[DBLP](https://dblp.org/pid/21/2983.html).
+[DBLP](https://dblp.org/pid/21/2983.html). This site is the fullest record of the work.

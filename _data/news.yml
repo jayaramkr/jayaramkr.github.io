@@ -13,6 +13,24 @@
 # only to appear in News on the home page — the /writing/ page builds its own
 # list straight from _posts/, so a post is never listed twice.
 
+- kind: other
+  title: "Joined BNY as Director, AI/ML Engineering"
+  outlet: BNY, New York
+  date: November 2026
+  note: >-
+    In the AI4Builders organization within the AI Hub, after twelve years at
+    IBM Research.
+
+- kind: other
+  title: "On the program committee for Middleware 2027"
+  url: https://middleware-conf.github.io/2027/
+  outlet: ACM/IFIP/USENIX Middleware
+  date: October 2026
+  note: >-
+    Middleware is where a lot of my own work has appeared, and I would like to see
+    strong submissions. If you are building systems for agents, for machine learning,
+    or for the cloud, send your best work there.
+
 - kind: writing
   title: "ALTK-Evolve: How learned memory tops the τ²-bench leaderboard on customer service tasks without a frontier model"
   url: https://huggingface.co/blog/ibm-research/altk-evolve-bc
