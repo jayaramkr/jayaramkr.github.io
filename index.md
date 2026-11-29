@@ -18,7 +18,7 @@ pulls the next paragraph into the heading.
 
 <p class="intro">
 I am a senior technical leader at <a href="https://research.ibm.com/people/jayaram-kr-kallapalayam-radhakrishnan">IBM Research</a>,
-working on <strong>agents and automation</strong>. My current focus is <strong>agentic memory</strong> —
+working on <strong>agents and automation</strong>. My recent focus has been <strong>agentic memory</strong> —
 how autonomous agents form, store, retrieve, and reuse what they learn from experience.
 </p>
 
@@ -36,7 +36,7 @@ the systems problem underneath that, and it is the one I spend my time on.
 
 {% include news_list.html items=news limit=4 %}
 
-## What I work on
+## Recent work
 
 **Agentic memory.** Turning agent trajectories into durable, retrievable knowledge — generating
 memory from execution traces, generalizing subtask-level knowledge so it transfers beyond the run
