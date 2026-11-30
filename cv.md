@@ -13,8 +13,7 @@ description: CV of Jayaram K Radhakrishnan — positions at IBM Research and HP 
   <li>
     <span class="cv-what">BNY</span>
     <span class="cv-where">New York, NY<span class="sep">·</span>2026 – present</span>
-    <span class="cv-note">Director, AI/ML Engineering, in the AI4Builders organization within
-    the AI Hub.</span>
+    <span class="cv-note">Director, AI/ML Engineering, in the AI Hub.</span>
   </li>
   <li>
     <span class="cv-what"><a href="https://research.ibm.com/people/jayaram-kr-kallapalayam-radhakrishnan">IBM Research</a></span>

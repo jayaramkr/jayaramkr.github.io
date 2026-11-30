@@ -1,6 +1,6 @@
 ---
 layout: default
-description: Jayaram K Radhakrishnan — Director, AI/ML Engineering at BNY. Previously IBM Research, working on agents, agentic memory, and federated learning.
+description: Jayaram K Radhakrishnan — AI and distributed systems researcher. Director, AI/ML Engineering in the AI Hub at BNY; previously IBM Research, working on agents, agentic memory, and federated learning.
 ---
 {%- comment -%}
 Counts used further down. Kept at the top of the file: a Liquid tag that trims
@@ -17,10 +17,11 @@ pulls the next paragraph into the heading.
 # Jayaram K Radhakrishnan
 
 <p class="intro">
-I am <strong>Director, AI/ML Engineering at BNY</strong>, in the AI4Builders organization
-within the AI Hub. Before that I spent twelve years at IBM Research working on agents and
-automation, most recently on <strong>agentic memory</strong> — how autonomous agents form,
-store, retrieve, and reuse what they learn from experience.
+I am an <strong>AI and distributed systems researcher</strong>. I am currently at BNY, where
+I am a <strong>Director, AI/ML Engineering</strong> in the AI Hub. Before that I spent twelve
+years at IBM Research working on agents and automation, most recently on
+<strong>agentic memory</strong> — how autonomous agents form, store, retrieve, and reuse what
+they learn from experience.
 </p>
 
 <p class="namenote">
